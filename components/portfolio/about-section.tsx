@@ -30,7 +30,7 @@ export function AboutSection({ content }: AboutSectionProps) {
             {/* Polaroid-style tilted photo */}
             <div className="relative w-56 sm:w-64 lg:w-72" style={{ transform: "rotate(-3deg)" }}>
               <div className="surface-card-strong rounded-2xl p-3 pb-7 shadow-xl">
-                <div className="relative aspect-[3/4] overflow-hidden rounded-xl">
+                <div className="profile-photo relative aspect-[3/4] overflow-hidden rounded-xl">
                   <Image
                     src={identity.profileImage}
                     alt={identity.name}

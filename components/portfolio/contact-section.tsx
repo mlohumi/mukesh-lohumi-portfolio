@@ -69,7 +69,7 @@ export function ContactSection({ content }: ContactSectionProps) {
             <div className="grid gap-4">
               {/* Profile photo + availability */}
               <div className="flex flex-col items-center gap-4 rounded-[28px] border border-white/10 bg-white/[0.03] p-6">
-                <div className="relative h-24 w-24 overflow-hidden rounded-full border-2 border-white/20">
+                <div className="profile-photo relative h-24 w-24 overflow-hidden rounded-full border-2 border-white/20">
                   <Image
                     src={identity.profileImage}
                     alt={identity.name}

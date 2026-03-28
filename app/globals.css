@@ -537,6 +537,22 @@ html.light .project-gradient-6 { background: linear-gradient(135deg, rgba(15,168
   animation: glow-pulse 4s ease-in-out infinite;
 }
 
+/* ─── Profile photo color grading ─── */
+.profile-photo img {
+  filter: brightness(1.05) contrast(1.08) saturate(0.85);
+  transition: filter 400ms ease;
+}
+.profile-photo:hover img {
+  filter: brightness(1.1) contrast(1.05) saturate(1);
+}
+
+html.light .profile-photo img {
+  filter: brightness(1.02) contrast(1.05) saturate(0.95);
+}
+html.light .profile-photo:hover img {
+  filter: brightness(1.05) contrast(1.02) saturate(1);
+}
+
 /* ─── Reduced motion ─── */
 @media (prefers-reduced-motion: reduce) {
   html {

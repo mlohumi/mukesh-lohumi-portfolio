@@ -119,8 +119,8 @@ export const portfolioContent: PortfolioContent = {
     location: "India / UAE-ready / Remote-friendly",
     summary:
       "I design and build AI-powered systems, enterprise chatbots, scalable backend architectures, and product prototypes across LLM applications, RAG pipelines, agentic AI systems, conversational automation, and enterprise integrations.",
-    profileImage: "/profile-placeholder.svg",
-    profileImageNote: "Replace /public/profile-placeholder.svg with a final portrait when ready.",
+    profileImage: "/profile.jpg",
+    profileImageNote: "Profile photo ready.",
     education: {
       institution: "National Institute of Technology Sikkim",
       degree: "Bachelor of Technology in Computer Science Engineering",

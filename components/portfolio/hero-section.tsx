@@ -105,7 +105,7 @@ export function HeroSection({ content }: HeroSectionProps) {
             <div className="glow-ring absolute inset-0 m-auto h-52 w-52 rounded-full bg-gradient-to-br from-[#89a7ff] via-[#5ae4c7] to-[#f8c37a] opacity-50 blur-2xl sm:h-68 sm:w-68 lg:h-84 lg:w-84" />
 
             {/* Photo circle */}
-            <div className="relative mx-auto h-48 w-48 overflow-hidden rounded-full border-2 border-white/20 shadow-2xl sm:h-64 sm:w-64 lg:h-80 lg:w-80">
+            <div className="profile-photo relative mx-auto h-48 w-48 overflow-hidden rounded-full border-2 border-white/20 shadow-2xl sm:h-64 sm:w-64 lg:h-80 lg:w-80">
               <Image
                 src={identity.profileImage}
                 alt={identity.name}

@@ -1,0 +1,30 @@
+<svg width="720" height="860" viewBox="0 0 720 860" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="720" height="860" rx="32" fill="#07101D"/>
+  <rect x="24" y="24" width="672" height="812" rx="28" fill="url(#paint0_linear_13_2)" fill-opacity="0.68" stroke="url(#paint1_linear_13_2)"/>
+  <circle cx="360" cy="272" r="112" fill="url(#paint2_radial_13_2)"/>
+  <path d="M236 617C236 547.964 291.964 492 361 492V492C430.036 492 486 547.964 486 617V617H236V617Z" fill="url(#paint3_linear_13_2)"/>
+  <rect x="124" y="662" width="472" height="12" rx="6" fill="#A3ACC2" fill-opacity="0.26"/>
+  <rect x="194" y="700" width="332" height="12" rx="6" fill="#A3ACC2" fill-opacity="0.18"/>
+  <rect x="172" y="96" width="376" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <text x="360" y="118" fill="#DCE5F8" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" letter-spacing="4">PROFILE IMAGE PLACEHOLDER</text>
+  <text x="360" y="775" fill="#DCE5F8" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle">Mukesh Lohumi</text>
+  <text x="360" y="812" fill="#A3ACC2" font-family="Arial, sans-serif" font-size="20" text-anchor="middle">Replace this asset with a final portrait</text>
+  <defs>
+    <linearGradient id="paint0_linear_13_2" x1="360" y1="24" x2="360" y2="836" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#16233F"/>
+      <stop offset="1" stop-color="#0A1324"/>
+    </linearGradient>
+    <linearGradient id="paint1_linear_13_2" x1="120" y1="76" x2="606" y2="780" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#89A7FF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#5AE4C7" stop-opacity="0.4"/>
+    </linearGradient>
+    <radialGradient id="paint2_radial_13_2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(360 244) rotate(90) scale(140)">
+      <stop stop-color="#89A7FF"/>
+      <stop offset="1" stop-color="#89A7FF" stop-opacity="0.15"/>
+    </radialGradient>
+    <linearGradient id="paint3_linear_13_2" x1="361" y1="492" x2="361" y2="617" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5AE4C7"/>
+      <stop offset="1" stop-color="#89A7FF"/>
+    </linearGradient>
+  </defs>
+</svg>
